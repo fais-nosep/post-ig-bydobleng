@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>IG Post Generator | faisdobleng</title>
+    <!-- Ikon Resmi dari FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mobile-container">
+        <!-- Navbar -->
+        <div class="navbar" id="navbar">
+            <div class="brand">IG Generator</div>
+            <!-- Garis Tiga (Hamburger Menu) -->
+            <button class="menu-btn" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Menu Panduan (Disembunyikan secara default) -->
+        <div class="instructions-menu" id="instructions-menu">
+            <h3><i class="fas fa-info-circle"></i> Cara Penggunaan</h3>
+            <ul>
+                <li>1. Upload gambar dari galeri Anda.</li>
+                <li>2. Masukkan Nama Akun Instagram.</li>
+                <li>3. Isi jumlah Like, Komentar, dan Share.</li>
+                <li>4. Tulis Caption atau keterangan foto.</li>
+                <li>5. Klik <strong>Buat Postingan</strong>.</li>
+                <li>6. Klik <strong>Download</strong> untuk menyimpan hasil.</li>
+            </ul>
+            <button onclick="toggleMenu()" class="btn-close">Tutup</button>
+        </div>
+
+        <!-- Form Input -->
+        <div class="form-section">
+            <h3 class="section-title">Buat Post Baru</h3>
+            <form id="upload-form" onsubmit="savePost(event)">
+                
+                <div class="input-group">
+                    <label>Pilih Gambar</label>
+                    <input type="file" id="post-image" accept="image/*" required>
+                </div>
+                
+                <div id="image-preview-container" style="display: none;">
+                    <img id="image-preview" src="" alt="Preview">
+                </div>
+
+                <div class="input-group">
+                    <label>Nama Instagram</label>
+                    <input type="text" id="post-username" placeholder="contoh: faisdobleng" required>
+                </div>
+
+                <div class="row-inputs">
+                    <div class="input-group">
+                        <label>Jumlah Like</label>
+                        <input type="number" id="post-likes" placeholder="1000" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Jumlah Komen</label>
+                        <input type="number" id="post-comments" placeholder="50" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Jumlah Share</label>
+                        <input type="number" id="post-shares" placeholder="10" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Caption</label>
+                    <textarea id="post-caption" rows="2" placeholder="Tulis caption di sini..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary w-100">Buat Postingan</button>
+            </form>
+        </div>
+
+        <!-- Daftar Postingan yang Dibuat -->
+        <div id="post-list" class="post-list-container">
+            <!-- Postingan IG akan di-render di sini -->
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Developer: <strong>faisdobleng</strong></p>
+        </div>
+    </div>
+
+    <!-- Library untuk mengubah HTML ke Gambar (Untuk Fitur Download) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

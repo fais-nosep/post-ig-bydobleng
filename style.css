@@ -1,0 +1,264 @@
+/* Reset & Basic Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+}
+
+/* Mobile Container */
+.mobile-container {
+    width: 100%;
+    max-width: 414px; 
+    background-color: #ffffff;
+    min-height: 100vh;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    position: relative;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #dbdbdb;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .brand {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #262626;
+    cursor: pointer;
+}
+
+/* Panduan Menu */
+.instructions-menu {
+    display: none;
+    background: #f8f9fa;
+    padding: 20px;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.instructions-menu.active {
+    display: block;
+}
+
+.instructions-menu h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #262626;
+}
+
+.instructions-menu ul {
+    list-style: none;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.btn-close {
+    margin-top: 15px;
+    padding: 8px 15px;
+    background: #dbdbdb;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+/* Formulir */
+.form-section {
+    padding: 20px;
+    border-bottom: 1px solid #dbdbdb;
+}
+
+.section-title {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #262626;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    color: #8e8e8e;
+    margin-bottom: 5px;
+}
+
+.input-group input, 
+.input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+}
+
+.row-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+#image-preview-container {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#image-preview {
+    max-width: 100%;
+    border-radius: 4px;
+    border: 1px solid #dbdbdb;
+}
+
+.btn-primary {
+    background-color: #0095f6;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+}
+
+/* Tampilan Post Instagram */
+.post-list-container {
+    background: #fafafa;
+    padding-bottom: 20px;
+}
+
+.ig-card {
+    background: #fff;
+    border-top: 1px solid #dbdbdb;
+    border-bottom: 1px solid #dbdbdb;
+    margin-bottom: 20px;
+}
+
+/* Area yang akan di-capture untuk Download */
+.capture-area {
+    background: #fff; 
+}
+
+.ig-header {
+    padding: 12px 15px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.ig-header .fa-user-circle {
+    font-size: 28px;
+    color: #8e8e8e;
+    margin-right: 10px;
+}
+
+.verified-badge {
+    color: #1d9bf0; /* Warna biru centang IG/Twitter */
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.ig-card img.post-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.ig-body {
+    padding: 10px 15px 15px 15px;
+}
+
+.ig-actions {
+    display: flex;
+    gap: 25px; /* Jarak dibuat lebih renggang */
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #262626;
+}
+
+.ig-likes {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.ig-caption {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.ig-comments, .ig-shares {
+    font-size: 13px;
+    color: #8e8e8e;
+    margin-bottom: 5px;
+}
+
+/* Tombol Action (Download & Hapus) */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    padding: 0 15px 15px 15px;
+}
+
+.download-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    flex: 1;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-top: 1px solid #dbdbdb;
+    font-size: 13px;
+    color: #8e8e8e;
+    margin-top: auto;
+}
